@@ -31,12 +31,15 @@ and
 [Ultra Street Fighter IV](https://github.com/AlxWolfenstein97/omarchy-ultra-street-fighter-iv-theme).
 
 <p align="center">
-  <img src="logo.png" alt="Contra: Operation Galuga wordmark used for unlock / README" width="520" />
+  <img src="logo.png" alt="Contra: Operation Galuga wordmark used for README / branding" width="520" />
 </p>
 
 ![Desktop preview](preview.png)
 
-![Unlock / Plymouth preview](preview-unlock.png)
+**Omarchy 4.6 lock note (RIP custom unlocks)**
+No, you’re not seeing ghosts in the terminal. On Omarchy 4.x through 4.5, these themes shipped custom unlock screens (logo/art and all), same era as the stock Omarchy theme unlocks. Omarchy 4.6 retired custom theme unlocks on both sides: the lock screen is now the Omarchy logo everywhere, tinted by your theme, on a theme-tinted background with theme-colored password fields.
+If you update these themes before updating Omarchy itself, an old unlock image may hang around like a cursed Hackerman leftover — it clears up once your box is updated. Stock themes keep theirs until the system package updates too.
+
 
 ## Install
 
@@ -72,13 +75,16 @@ cp ~/.config/omarchy/themes/operation-galuga/screensaver.txt ~/.config/omarchy/b
 
 Cycle wallpapers with `omarchy theme bg next`.
 
+
+**Background intros (4.5, now documented) + loops (4.6)**
+Every wallpaper has a matching intro clip in `backgrounds/intros/<wallpaper-stem>.mp4` (same filename as the wallpaper). Intros are a 4.5 Omarchy feature: in 4.5 they played on theme switch; in 4.6 they also play when switching wallpapers within the same theme. Loops are a 4.6 option — optional looping video wallpapers go in `backgrounds/loops/` (none bundled here by default, unless noted later).
+*Taste note:* I run these themes daily anyway, so intros were a good two-birds-one-stone excuse to actually use the feature. They were stitched together with a small ffmpeg/scripted generator pass. I’m mostly blind, so they look cool to me — but “mostly blind person + video generation” means a well-sighted person might fairly call them trash. If that’s you: fork/retune, swap in your own, or just turn intros off (`omarchy theme bg intro disable`).
 ## What’s in the pack
 
 | Asset | Role |
 |-------|------|
 | `colors.toml` | Palette (the real theme) |
 | `backgrounds/` | HUD-less / logo-free wallpapers |
-| `unlock.png` / `preview-unlock.png` | Plymouth unlock + picker mockup |
 | `preview.png` | Theme switcher preview |
 | `icon.txt` / `logo.txt` (+ `about.txt` / `screensaver.txt`) | About & screensaver **ASCII** branding |
 | `icon.png` / `logo.png` | Same marks as images (README + optional “Set From Image”) |
@@ -109,8 +115,6 @@ Screensaver / logo ASCII has **no empty lines** (dense pack, same rule as the
 other game themes when the art set allows it).
 
 ### Unlock
-
-Appearance → Unlock → pick this theme (`unlock.png` / `preview-unlock.png`).
 
 ## Extend further with plugins
 
