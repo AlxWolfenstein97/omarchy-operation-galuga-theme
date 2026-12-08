@@ -135,9 +135,9 @@ inch-a-lada if you want the desktop to feel like yours.
 | **[OmaOBS](https://github.com/AlxWolfenstein97/omaobs)** | OBS Studio (real Yami `Omarchy.ovt`) |
 | **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | Pointer / Adwaita XCursor recolor (+ optional SDDM) |
 | **[OmaHud](https://github.com/AlxWolfenstein97/omahud)** | MangoHud colors only — live in-game retint |
-| **[OmaBoot](https://github.com/AlxWolfenstein97/omaboot)** | Limine boot menu colors |
+| **[OmaBoot](https://github.com/AlxWolfenstein97/omaboot)** | Limine boot menu colors (niche on 4.6 UEFI systemd-boot; useful for Limine-backed installs) |
 | **[OmaVT](https://github.com/AlxWolfenstein97/omavt)** | Virtual console / TTY palette |
-| **[OmaTTY](https://github.com/AlxWolfenstein97/omatty)** | Console font (Terminus-first, accessibility) |
+| **[OmaTTY](https://github.com/AlxWolfenstein97/omatty)** | Console font override (niche: low-vision/cramped screens; Omarchy 4.6 already sets Terminus by display) |
 
 **Boom-in — one paste.** `--enable --yes` skips the per-plugin clone/enable
 prompts; arm-all then arms deps + Appearance/theme-set + root/SDDM/DRM (no Y/n).
@@ -149,9 +149,10 @@ omarchy plugin add https://github.com/AlxWolfenstein97/chroma.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omaobs.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omacursor.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omahud.git --enable --yes
-omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
-omarchy plugin add https://github.com/AlxWolfenstein97/omatty.git --enable --yes
+# Optional / niche on typical UEFI Omarchy 4.6 (Limine-backed or low-vision console override cases):
+# omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
+# omarchy plugin add https://github.com/AlxWolfenstein97/omatty.git --enable --yes
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
 ```
 
