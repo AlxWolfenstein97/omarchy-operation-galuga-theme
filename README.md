@@ -76,8 +76,15 @@ cp ~/.config/omarchy/themes/operation-galuga/screensaver.txt ~/.config/omarchy/b
 Cycle wallpapers with `omarchy theme bg next`.
 
 
+**The last wall** is the OMARCHY wordmark wall that Omarchy's own stock themes
+ship as `omarchy.webp`: Omarchy's `logo.svg` in `accent`, centered on
+`background`, at the same size and position. It's here for anyone who'd
+rather have plain colors that match, the same way the boot splash, login and
+shutdown screens now follow the theme. It stays completely still: no intro,
+no loop.
+
 **Background intros (4.5, now documented) + loops (4.6)**
-Every wallpaper has a matching intro clip in `backgrounds/intros/<wallpaper-stem>.mp4` (same filename as the wallpaper). Intros are a 4.5 Omarchy feature: in 4.5 they played on theme switch; in 4.6 they also play when switching wallpapers within the same theme. Loops are a 4.6 option — optional looping video wallpapers go in `backgrounds/loops/` (a subtle loop is bundled for the first wallpaper by default).
+Every wallpaper except the wordmark has a matching intro clip in `backgrounds/intros/<wallpaper-stem>.mp4` (same filename as the wallpaper). Intros are a 4.5 Omarchy feature: in 4.5 they played on theme switch; in 4.6 they also play when switching wallpapers within the same theme. Loops are a 4.6 option — optional looping video wallpapers go in `backgrounds/loops/` (a subtle loop is bundled for the first wallpaper by default).
 *Taste note:* I run these themes daily anyway, so intros were a good two-birds-one-stone excuse to actually use the feature. They were stitched together with a small ffmpeg/scripted generator pass. I’m mostly blind, so they look cool to me — but “mostly blind person + video generation” means a well-sighted person might fairly call them trash. If that’s you: fork/retune, swap in your own, or just turn intros off (`omarchy theme bg intro disable`). Same goes for the bundled loop.
 ## What’s in the pack
 
