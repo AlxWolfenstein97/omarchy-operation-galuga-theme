@@ -184,10 +184,8 @@ full wipe: `…/<plugin>/uninstall.sh --yes`.
 - **[Omacord](https://github.com/ASwenia/omacord)** — Vesktop / Vencord Discord
   follows Omarchy themes live:  
   `omarchy plugin add https://github.com/ASwenia/omacord --enable`
-- **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync)** — the Steam
-  client follows Omarchy themes live, through Millennium. Install
-  Millennium first (`yay -S millennium`), then pick **Omarchy** once under
-  Millennium → Themes:  
+- **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync)** — the Steam client
+  follows Omarchy themes live:  
   `omarchy plugin add https://github.com/Lik1ch/omarchy-steam-theme-sync --enable`
 
 ### Agent / desktop bridge
