@@ -114,83 +114,79 @@ expect magic from the PNGs — the hand text is the good path.
 Screensaver / logo ASCII has **no empty lines** (dense pack, same rule as the
 other game themes when the art set allows it).
 
-### Unlock
-
 ## Extend further with plugins
 
-This repo is **palette + assets** on purpose. Omarchy already color-coordinates
-the shell, terminals, and editor from `colors.toml`. The plugins below push that
-idea as far as it can reasonably go — optional extenders, not required theme
-baggage. Themes keep working without them; authors can stick to the snappier
-stock pipeline if they prefer.
+This repo is **palette + assets** on purpose. Omarchy already
+color-coordinates the shell, terminals and editor from `colors.toml`. The
+plugins below push that as far as it can reasonably go. They're optional
+extenders, not theme baggage: the theme works without them, and they work with
+every theme, not just this one.
 
-They do **not** depend on each other. Pick what you want; run the whole
+They don't depend on each other. Pick what you want, or run the whole
 inch-a-lada if you want the desktop to feel like yours.
 
 ### The big sweep
 
+Omarchy 4.6 already themes Qt apps and icons itself. These plugins pick up the
+places it still leaves on their defaults.
+
 | Plugin | What it themes |
 |--------|----------------|
-| **[Chroma](https://github.com/AlxWolfenstein97/chroma)** | GTK3 / GTK4 / libadwaita + Qt |
-| **[OmaOBS](https://github.com/AlxWolfenstein97/omaobs)** | OBS Studio (real Yami `Omarchy.ovt`) |
-| **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | Pointer / Adwaita XCursor recolor (+ optional SDDM) |
-| **[OmaHud](https://github.com/AlxWolfenstein97/omahud)** | MangoHud colors only — live in-game retint |
-| **[OmaBoot](https://github.com/AlxWolfenstein97/omaboot)** | Limine boot menu colors (niche on 4.6 UEFI systemd-boot; useful for Limine-backed installs) |
+| **[Chroma](https://github.com/AlxWolfenstein97/chroma)** | GTK3 / GTK4 / libadwaita apps (Qt is Omarchy's own) |
+| **[OmaOBS](https://github.com/AlxWolfenstein97/omaobs)** | OBS Studio |
+| **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | Mouse pointer (+ optional login screen) |
+| **[OmaHud](https://github.com/AlxWolfenstein97/omahud)** | MangoHud colors, live in game |
+| **[OmaOffice](https://github.com/AlxWolfenstein97/omaoffice)** | LibreOffice's page: paper, text, links and marks |
 | **[OmaVT](https://github.com/AlxWolfenstein97/omavt)** | Virtual console / TTY palette |
-| **[OmaTTY](https://github.com/AlxWolfenstein97/omatty)** | Deprecated on Omarchy 4.6 (live-only font visualizer; Omarchy already provisions console fonts). Prefer Omarchy + OmaVT. |
+| **[OmaBoot](https://github.com/AlxWolfenstein97/omaboot)** | Limine boot menu colors (Limine installs only) |
 
-**Boom-in — one paste.** `--enable --yes` skips the per-plugin clone/enable
-prompts; arm-all then arms deps + Appearance/theme-set + root/SDDM/DRM (no Y/n).
-Omit any `plugin add` line you do not want; arm-all only touches what is
-installed. Sudo may ask once — that is the boom, not a menu.
+**Boom-in: one paste.** `--enable --yes` skips the per-plugin prompts, then
+arm-all arms everything that's installed. Leave out any `plugin add` line you
+don't want. Sudo may ask once.
 
 ```bash
 omarchy plugin add https://github.com/AlxWolfenstein97/chroma.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omaobs.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omacursor.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omahud.git --enable --yes
+omarchy plugin add https://github.com/AlxWolfenstein97/omaoffice.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
-# Optional / niche on typical UEFI Omarchy 4.6 (Limine-backed or low-vision console override cases):
+# Limine installs only (for example Omarchy on legacy BIOS). A typical UEFI
+# install boots systemd-boot, which has no menu colors to theme:
 # omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
-# Deprecated on Omarchy 4.6 (live-only; avoid boot-persist): 
-# omarchy plugin add https://github.com/AlxWolfenstein97/omatty.git --enable --yes
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
 ```
 
-**Boom-out — one paste.** Teardown + ledger pkg drop + plugin remove.
-Ledger drops only what we recorded pulling; may fail and stay if something else
-still needs the package (e.g. Goverlay after Pillow) — fine. Loud boom-in after
-this is enough — no tombstone purge needed (optional OCD flag lives on the
-plugin READMEs).
+**Boom-out: one paste.** Tears down every installed family plugin and drops
+only the packages they recorded pulling.
 
 ```bash
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/wipe-all-family.sh
 ```
 
-**Piece-meal** (not boom): one plugin’s Workshop paste — `plugin add` + interactive
-`install.sh` (asks [Y/n]) — lives on that plugin’s GitHub README. Single-plugin
-full wipe: `…/<plugin>/uninstall.sh --yes`.
+**Piece-meal:** each plugin's README has its own install and uninstall.
 
-### Browser (manual)
+### Browser
 
-- **[OmaWeb](https://github.com/AlxWolfenstein97/omaweb)** — reshapes the
-  official Catppuccin userstyles bundle to the active `colors.toml` and hands it
-  to the normal Stylus extension, with an optional Dark Reader export for sites
-  no userstyle covers. Manual by design: no Appearance row and no family boom.
-  Browser flags and the one-time Stylus import are covered on that README.
+- **[OmaWeb](https://github.com/AlxWolfenstein97/omaweb)**: reshapes the
+  official Catppuccin userstyles bundle to the active theme and paints it with
+  a small extension of its own. Theme switches repaint open tabs live. Works in
+  Google Chrome, Chromium, Brave and Edge. Install steps are on its README.
+
+### Shell
+
+- **[OmaMenu](https://github.com/AlxWolfenstein97/omamenu)**: the stock menu,
+  with highlighted rows that scroll far enough to read.
 
 ### Already solved elsewhere (gladly)
 
-- **[Omacord](https://github.com/ASwenia/omacord)** — Vesktop / Vencord Discord
+- **[Omacord](https://github.com/ASwenia/omacord)**: Vesktop / Vencord Discord
   follows Omarchy themes live, so chat matches the rest of the desktop.
-- **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync)** — the Steam client
+- **[Steam Theme Sync](https://github.com/Lik1ch/omarchy-steam-theme-sync)**: the Steam client
   follows Omarchy themes live, so your game library matches the rest of the desktop.
-
-### Agent / desktop bridge
-
-- **[OMCP](https://github.com/btsouth/omarchy-omcp)** — MCP desktop bridge: lets an AI
-  agent switch themes, arrange windows and take screenshots, which is how these
-  themes get checked and shot.
+- **[OMCP](https://github.com/btsouth/omarchy-omcp)**: MCP desktop bridge. It lets
+  an AI agent switch themes, arrange windows and take screenshots, which is how
+  these themes get checked and shot.
 
 Browse more on the [Omarchy Plugins](https://plugins.omarchy.org/) site.
 
