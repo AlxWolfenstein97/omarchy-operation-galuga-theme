@@ -141,7 +141,7 @@ places it still leaves on their defaults.
 |--------|----------------|
 | **[Chroma](https://github.com/AlxWolfenstein97/chroma)** | GTK3 / GTK4 / libadwaita apps (Qt is Omarchy's own) |
 | **[OmaOBS](https://github.com/AlxWolfenstein97/omaobs)** | OBS Studio |
-| **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | Mouse pointer (+ optional login screen) |
+| **[OmaCursor](https://github.com/AlxWolfenstein97/omacursor)** | Mouse pointer (the login screen keeps Omarchy’s own) |
 | **[OmaHud](https://github.com/AlxWolfenstein97/omahud)** | MangoHud colors, live in game |
 | **[OmaOffice](https://github.com/AlxWolfenstein97/omaoffice)** | LibreOffice's page: paper, text, links and marks |
 | **[OmaVT](https://github.com/AlxWolfenstein97/omavt)** | Virtual console / TTY palette |
