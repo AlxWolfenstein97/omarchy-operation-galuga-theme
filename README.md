@@ -76,12 +76,11 @@ cp ~/.config/omarchy/themes/operation-galuga/screensaver.txt ~/.config/omarchy/b
 Cycle wallpapers with `omarchy theme bg next`.
 
 
-**The last wall** is the OMARCHY wordmark wall that Omarchy's own stock themes
-ship as `omarchy.webp`: Omarchy's `logo.svg` in `accent`, centered on
-`background`, at the same size and position. It's here for anyone who'd
-rather have plain colors that match, the same way the boot splash, login and
-shutdown screens now follow the theme. It stays completely still: no intro,
-no loop.
+**The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
+ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
+`accent`, centered on `background`, at the same size and position. It's here
+for anyone who'd rather have plain colors that match the theme. It stays
+completely still: no intro, no loop.
 
 **Background intros (4.5, now documented) + loops (4.6)**
 Every wallpaper except the wordmark has a matching intro clip in `backgrounds/intros/<wallpaper-stem>.mp4` (same filename as the wallpaper). Intros are a 4.5 Omarchy feature: in 4.5 they played on theme switch; in 4.6 they also play when switching wallpapers within the same theme. Loops are a 4.6 option — optional looping video wallpapers go in `backgrounds/loops/` (a subtle loop is bundled for the first wallpaper by default).
@@ -158,8 +157,9 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omacursor.git --enable --
 omarchy plugin add https://github.com/AlxWolfenstein97/omahud.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omaoffice.git --enable --yes
 omarchy plugin add https://github.com/AlxWolfenstein97/omavt.git --enable --yes
-# Limine installs only (for example Omarchy on legacy BIOS). A typical UEFI
-# install boots systemd-boot, which has no menu colors to theme:
+# Limine installs only: older installs, BIOS machines, Intel Macs and some
+# installs alongside Windows (`omarchy boot backend` tells you). A new UEFI
+# install usually boots systemd-boot, which has no menu colors to theme:
 # omarchy plugin add https://github.com/AlxWolfenstein97/omaboot.git --enable --yes
 ~/.config/omarchy/plugins/io.github.alxwolfenstein97.chroma/tools/arm-all-family.sh
 ```
