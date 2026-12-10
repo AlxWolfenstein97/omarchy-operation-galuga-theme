@@ -130,7 +130,7 @@ extenders, not theme baggage: the theme works without them, and they work with
 every theme, not just this one.
 
 They don't depend on each other. Pick what you want, or run the whole
-inch-a-lada if you want the desktop to feel like yours.
+enchilada if you want the desktop to feel like yours.
 
 ### The big sweep
 
