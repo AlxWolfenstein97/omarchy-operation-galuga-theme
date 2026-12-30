@@ -44,15 +44,15 @@ Coming back to it later? Pick **Operation Galuga** in **Appearance > Theme**.
 
 ## Wallpapers
 
-6 wallpapers come with the theme. Flip through them with
+5 wallpapers come with the theme. Flip through them with
 **Appearance > Background**, or `omarchy theme bg next`.
 
 Each wallpaper but the last starts with a short intro clip: the picture
-brightens in from dark and drifts into place. The first one also has a slow
-loop. I'm mostly blind, so they look
-cool to me, but a well-sighted person might fairly call them trash. If that's
-you: swap in your own, or turn intros off with
-`omarchy theme bg intro disable`.
+brightens in from dark and settles into place. The first one also has a calm
+loop, where the picture stays still and its lights flicker.
+I'm mostly blind, so they look cool to me, but a well-sighted person might
+fairly call them trash. If that's you: swap in your own, or turn intros off
+with `omarchy theme bg intro disable`.
 
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
@@ -124,12 +124,6 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
 ```
 
 Each plugin's README covers installing and removing it on its own.
-
-Someone else's plugin, gladly:
-
-- **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
-  that lets an AI agent switch themes, arrange windows and take screenshots,
-  which is how this theme gets checked and shot.
 
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
@@ -211,6 +205,33 @@ Intros live in `backgrounds/intros/<wallpaper-stem>.mp4` and play when you
 switch to the theme or to that wallpaper. The loop lives in
 `backgrounds/loops/<wallpaper-stem>.mp4` and plays after the intro (not on
 battery, with animations off, or in a virtual machine).
+
+### Where the colors come from
+
+The main ones are measured on the game's own screenshots, menus and HUD
+where there is one:
+
+| Color | Where it's from |
+|-------|-----------------|
+| `accent` `#FF5520` | Contra fire, from the first version |
+| `yellow` `#F0B83C` | The flames in the logo (`#E9AE33`), a touch brighter |
+| `cyan` `#7DF0F3` | The boss's lasers, a touch deeper; the second border color |
+| `magenta` `#C27FF8` | The purple weapon icons on the HUD, lifted |
+| `blue` `#5BA9DF` | The sky behind the jungle level |
+| `background` `#20160F` | From the first version |
+
+The rest is tuned to sit with those and stay readable.
+
+### The clips and wallpapers
+
+No health bars, scores or menus in any wallpaper: that's the rule for this
+whole series. One picture used to be here twice, once with bars above and below. Only the full-screen one stayed. Where each one is from is in the
+[credits](#credits--legal-ish).
+
+A small script of mine renders the clips. An intro ends on the exact
+wallpaper, so nothing jumps when it stops, and a loop starts and ends on it
+too. In the loop the picture itself never moves, only light does. Omarchy's own
+Catppuccin clips set the bar for calm.
 
 </details>
 
