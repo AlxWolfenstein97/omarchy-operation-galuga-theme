@@ -53,6 +53,7 @@ Coming back to it later? Pick **Operation Galuga** in **Appearance > Theme**.
 | 2 | A helicopter against the alien |
 | 3 | The crew blasting through |
 | 4 | The squad in the dropship |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark in front of an explosion |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: an explosion
